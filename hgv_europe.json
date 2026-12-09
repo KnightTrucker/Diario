@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "database_version": "2026.12.07-1416Z",
+  "database_version": "2026.12.09-1724Z",
   "year": 2026,
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "timezone": "Europe/Paris",
   "disclaimer": "Supporto alla pianificazione. Le restrizioni possono essere modificate, sospese o integrate da provvedimenti locali/temporanei. Verificare sempre la fonte ufficiale prima del viaggio.",
   "countries": {
@@ -38836,7 +38836,7 @@
       "source": "CH_ASTRA"
     }
   ],
-  "checked_at": "2026-12-07T14:16:42Z",
+  "checked_at": "2026-12-09T17:24:39Z",
   "years_available": [
     2026,
     2027
@@ -38844,43 +38844,43 @@
   "coverage_through": "2027-12-31",
   "source_status": {
     "IT-2026": {
-      "checked_at": "2026-12-07T14:16:30Z",
+      "checked_at": "2026-12-09T17:24:25Z",
       "status": "error",
       "url": "https://www.mit.gov.it/comunicazione/news/mezzi-pesanti-calendario-2026-dei-divieti-di-circolazione-stradale",
       "error": "solo 0 righe calendario estratte"
     },
     "IT-2027": {
-      "checked_at": "2026-12-07T14:16:38Z",
+      "checked_at": "2026-12-09T17:24:33Z",
       "status": "not_found",
       "url": null
     },
     "FR-2026": {
-      "checked_at": "2026-12-07T14:16:41Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     },
     "FR-2027": {
-      "checked_at": "2026-12-07T14:16:41Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     },
     "AT-2026": {
-      "checked_at": "2026-12-07T14:16:41Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     },
     "AT-2027": {
-      "checked_at": "2026-12-07T14:16:41Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     },
     "ES-2026": {
-      "checked_at": "2026-12-07T14:16:42Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     },
     "ES-2027": {
-      "checked_at": "2026-12-07T14:16:42Z",
+      "checked_at": "2026-12-09T17:24:39Z",
       "status": "not_found",
       "url": null
     }
